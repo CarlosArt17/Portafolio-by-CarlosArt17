@@ -1,7 +1,7 @@
 import { ProjectCard } from "./ProjectCard";
 import { motion } from "motion/react";
-import vidaRosaImage from "@/assets/VidaRosaApp.png";
-import appVidaRosaImage from "@/assets/VidaRosaNetwork.png";
+import vidaRosaImage from "@/assets/VidaRosaNetwork.png";
+import appVidaRosaImage from "@/assets/VidaRosaApp.png";
 import inventorySystemImage from "@/assets/SistemaGestion.png";
 import dashboardImage from "@/assets/DashboardAnalitico.png";
 
